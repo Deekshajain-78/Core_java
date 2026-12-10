@@ -2,7 +2,8 @@
     "java.project.sourcePaths": [
         "src",
         "methods",
-        "Pattern_matching"
+        "Pattern_matching",
+        "Core_java-main/array/arrayExamples"
     ],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
